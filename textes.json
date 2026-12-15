@@ -1,0 +1,11 @@
+{
+  "maj": "2026-12-15",
+  "textes": [
+    {
+      "id": "2026-12-15-essai",
+      "titre": "Texte d'essai",
+      "date": "15/12/2026",
+      "texte": "Bonjour, ici l'atelier Maison Esclavissat.\n\nCe texte sert d'essai : règle la vitesse et la taille dans les réglages, puis lance l'enregistrement avec le bouton rouge.\n\nTouche le texte pour faire une pause. Fais-le glisser pour revenir en arrière.\n\nPour ajouter un vrai texte, demande à Claude : ajoute au prompteur, puis ton texte."
+    }
+  ]
+}
