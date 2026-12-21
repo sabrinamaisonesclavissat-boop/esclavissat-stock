@@ -1,15 +1,16 @@
 {
   "maj": "2026-12-21",
   "stock": {
+    "glouglou-oeillets|unique|oeillet-noir": 3,
+    "glouglou-oeillets|unique|oeillet-rouge": 1,
     "glouglou|classique|bourgogne-transparent": 3,
     "glouglou|classique|butter-lemon-brillant": 2,
     "glouglou|classique|dune-brillant": 1,
     "glouglou|classique|ebene-mat": 1,
     "glouglou|classique|pink-brillant": 1,
     "glouglou|classique|pink-mat": 3,
+    "glouglou|classique|rouge-rivoli-brillant": 1,
     "glouglou|classique|sable-mat": 1,
-    "glouglou|classique|vert-ara-transparent": 5,
-    "glouglou-oeillets|unique|oeillet-noir": 3,
-    "glouglou-oeillets|unique|oeillet-rouge": 1
+    "glouglou|classique|vert-ara-transparent": 5
   }
 }
