@@ -1,5 +1,5 @@
 {
-  "maj": "2026-12-22",
+  "maj": "2026-12-23",
   "stock": {
     "glouglou-oeillets|unique|oeillet-classique": 4,
     "glouglou-oeillets|unique|oeillet-noir": 3,
@@ -9,7 +9,6 @@
     "glouglou|classique|ebene-mat": 1,
     "glouglou|classique|pink-brillant": 1,
     "glouglou|classique|pink-mat": 2,
-    "glouglou|classique|sable-mat": 1,
-    "glouglou|classique|vert-ara-transparent": 1
+    "glouglou|classique|sable-mat": 1
   }
 }
